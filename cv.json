@@ -1,0 +1,606 @@
+{
+  "meta": {
+    "lang": "fr",
+    "languages": [
+      "fr"
+    ],
+    "description": "Islem Louati, ingénieure full stack Java / Angular à dominante back-end, cinq ans d'expérience : microservices, IoT industriel, POS et paiement, développement assisté par IA."
+  },
+  "profile": {
+    "name": "Islem Louati",
+    "givenName": "Islem",
+    "familyName": "Louati",
+    "headline": "Full Stack Java / Angular à dominante back-end",
+    "tagline": "Cinq ans à construire des **back-ends qui tiennent en production** : IoT industriel, paiement et POS, santé. Java et Kotlin en microservices, le front quand il le faut, et l'IA comme levier.",
+    "location": "France",
+    "archetype": "engineer",
+    "summary": [
+      "Ingénieure en informatique avec cinq ans d'expérience, je conçois et fais évoluer des back-ends Java et Kotlin en architecture microservices. C'est mon cœur de métier, et je prends aussi le front (Angular, React) quand le projet le demande.",
+      "Je travaille aujourd'hui sur LX CONNECT, la plateforme IoT industrielle de LACROIX Impulse. Avant cela, près de trois ans chez INNOFAB sur une solution POS soumise à certification, où j'ai tenu le rôle de backup tech lead : mises en production, suivi du sprint, continuité de service.",
+      "J'ai aussi mené en freelance une application médicale de bout en bout, de l'analyse du besoin à la livraison.",
+      "Je développe au quotidien avec Claude Code, et j'ai construit mon propre outillage autour : skills, serveurs MCP et outils personnels, pour développer plus efficacement.",
+      "Curieuse et motivée, je cherche des projets exigeants où contribuer activement."
+    ],
+    "facts": [
+      {
+        "label": "Basée en",
+        "value": "France"
+      },
+      {
+        "label": "Expérience",
+        "value": "5 ans"
+      },
+      {
+        "label": "Dominante",
+        "value": "Back-end : Java, Kotlin, Spring Boot"
+      },
+      {
+        "label": "Langues",
+        "value": "Arabe, français, anglais"
+      }
+    ],
+    "photo": {
+      "src": "assets/islem-louati.jpg",
+      "alt": "Portrait d'Islem Louati"
+    }
+  },
+  "contact": {
+    "email": "islemlouati1@gmail.com",
+    "phone": "+33 6 33 95 86 52",
+    "location": "France",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/islem-louati"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/islemlouatii"
+      }
+    ]
+  },
+  "roles": [
+    {
+      "id": "fullstack",
+      "name": "Ingénieure Full Stack",
+      "summary": "Un profil full stack à **dominante back-end**, présent sur les cinq postes du parcours : services Java, Kotlin et Spring Boot en microservices, API REST, tests et qualité de code. Le front Angular et React vient en complément, quand le projet le demande.",
+      "parts": [
+        {
+          "id": "backend",
+          "name": "Back-End"
+        },
+        {
+          "id": "frontend",
+          "name": "Front-End"
+        }
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "Backup Tech Lead (INNOFAB)",
+      "summary": "Un rôle tenu **chez INNOFAB uniquement**, en relais du tech lead sur une solution POS en production : mises en production, suivi du sprint, arbitrage des conflits et lien direct avec les Product Owners."
+    },
+    {
+      "id": "ai",
+      "name": "Développement assisté par IA",
+      "summary": "L'IA comme outil de travail, pas comme gadget : développement au quotidien avec Claude Code, et création de l'outillage qui va avec (skills, serveurs MCP, outils personnels) pour **développer plus efficacement**."
+    }
+  ],
+  "experience": [
+    {
+      "id": "lacroix",
+      "role": "Développeuse Back-End Java / Kotlin, microservices IoT",
+      "company": "LACROIX Impulse",
+      "employer": "Telitem",
+      "location": "Rennes, France",
+      "start": "2025-11",
+      "end": null,
+      "summary": "Au cœur de LX CONNECT, la plateforme IoT industrielle de LACROIX Impulse : une architecture microservices qui gère les équipements connectés, les licences et les échanges de données.",
+      "roles": [
+        "backend"
+      ],
+      "roleSince": {
+        "ai": "2025-11"
+      },
+      "highlights": [
+        {
+          "text": "Développe les nouvelles fonctionnalités back-end de la plateforme en Java et Kotlin avec Spring Boot.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "Conçoit et fait évoluer les API REST des services de la plateforme.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "Contribue aux briques centrales : Device Twins, modules d'extension et License Service.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "Livre les fonctionnalités de MQTT Data Sharing, de Store & Forward et de tableaux de bord.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "Assure les migrations de base de données avec Liquibase.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "Mène les analyses techniques, participe aux revues de code et résout les anomalies.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "Renforce la qualité du code par les tests unitaires et l'amélioration continue.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "Travaille en Agile (Scrum) avec le Front-End, le DevOps et le Product Owner.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "Développe au quotidien avec Claude Code.",
+          "roles": [
+            "ai"
+          ]
+        },
+        {
+          "text": "A créé des skills et des serveurs MCP pour étendre l'assistant.",
+          "roles": [
+            "ai"
+          ]
+        },
+        {
+          "text": "A créé ses propres outils pour développer plus efficacement.",
+          "roles": [
+            "ai"
+          ]
+        }
+      ],
+      "tags": [
+        "Java 17/25",
+        "Kotlin",
+        "Spring Boot",
+        "PostgreSQL",
+        "Kafka",
+        "Redis",
+        "MQTT",
+        "Docker",
+        "Kubernetes",
+        "Liquibase",
+        "Keycloak",
+        "Gradle",
+        "GitLab CI/CD",
+        "Rancher",
+        "K9s",
+        "Warp10",
+        "Claude Code",
+        "MCP"
+      ]
+    },
+    {
+      "id": "innofab",
+      "role": "Ingénieure Full Stack Java, Spring, microservices",
+      "company": "INNOFAB",
+      "location": "Tunis",
+      "start": "2023-01",
+      "end": "2025-11",
+      "summary": "Conception et développement de « MYBE », une solution POS (point de vente) en Java 11, Spring Boot, React.js et PostgreSQL. Backup tech lead de l'équipe : mises en production, suivi du sprint et résolution des conflits.",
+      "roles": [
+        "frontend",
+        "backend"
+      ],
+      "highlights": [
+        {
+          "text": "A développé les microservices back-end de la solution POS en Java 11, Hibernate 4 et Maven, en Scrum.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "A sécurisé le code par des tests unitaires rigoureux avec Mockito et JaCoCo.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "A créé et documenté les webservices REST.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "A pris en charge les mises en production et le lien avec les Product Owners.",
+          "roles": [
+            "lead"
+          ]
+        },
+        {
+          "text": "A suivi le sprint et arbitré les conflits, en relais du tech lead.",
+          "roles": [
+            "lead"
+          ]
+        },
+        {
+          "text": "A garanti la continuité de service en production.",
+          "roles": [
+            "lead",
+            "backend"
+          ]
+        },
+        {
+          "text": "A participé à la certification de logiciels de paiement et de POS : conformité aux normes de sécurité et mécanismes de cryptographie.",
+          "roles": [
+            "backend"
+          ]
+        }
+      ],
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "RabbitMQ",
+        "PostgreSQL",
+        "Mockito",
+        "JaCoCo",
+        "SonarQube",
+        "Kafka",
+        "Bitbucket"
+      ]
+    },
+    {
+      "id": "cabinet",
+      "role": "Développeuse Full Stack Java / Angular",
+      "company": "Freelance, cabinet de médecine privé",
+      "location": "Tunis",
+      "start": "2022-09",
+      "end": "2022-12",
+      "summary": "Une application de gestion pour un cabinet médical, menée en freelance sur tout son cycle de vie : analyse du besoin, back-end Java, conception UX/UI et front-end Angular.",
+      "roles": [
+        "frontend",
+        "backend"
+      ],
+      "highlights": [
+        {
+          "text": "A recueilli le besoin et rédigé les spécifications fonctionnelles : patients, rendez-vous, dossiers médicaux, prescriptions.",
+          "roles": [
+            "frontend",
+            "backend"
+          ]
+        },
+        {
+          "text": "A conçu l'UX/UI et développé le front-end en Angular.",
+          "roles": [
+            "frontend"
+          ]
+        },
+        {
+          "text": "A développé les services REST donnant un accès sécurisé aux données médicales.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "A couvert les fonctionnalités critiques par des tests unitaires et d'intégration.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "A structuré l'application en architecture n-tier, en Agile Scrum.",
+          "roles": [
+            "frontend",
+            "backend"
+          ]
+        }
+      ],
+      "tags": [
+        "Java",
+        "Spring (Boot, Data, Test, Security)",
+        "Angular",
+        "PostgreSQL",
+        "JUnit"
+      ]
+    },
+    {
+      "id": "digitalcook",
+      "role": "Développeuse Full Stack",
+      "company": "DigitalCook Consulting",
+      "location": "Paris, France",
+      "start": "2022-01",
+      "end": "2022-08",
+      "summary": "Une plateforme de gestion de CV en Java 11, Spring Boot, React.js et MySQL, du cahier des charges à la conception puis au développement.",
+      "roles": [
+        "frontend",
+        "backend"
+      ],
+      "highlights": [
+        {
+          "text": "A mené les analyses techniques à partir du cahier des charges et rédigé les documents de conception.",
+          "roles": [
+            "frontend",
+            "backend"
+          ]
+        },
+        {
+          "text": "A développé le back-end en Java 11, Spring Boot et Maven.",
+          "roles": [
+            "backend"
+          ]
+        },
+        {
+          "text": "A développé le front-end en React.js.",
+          "roles": [
+            "frontend"
+          ]
+        },
+        {
+          "text": "A couvert le code par des tests unitaires JUnit.",
+          "roles": [
+            "backend"
+          ]
+        }
+      ],
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "MySQL",
+        "N-tier"
+      ]
+    },
+    {
+      "id": "tns",
+      "role": "Stagiaire Full Stack",
+      "company": "TNS",
+      "location": "Tunis",
+      "start": "2021-07",
+      "end": "2021-12",
+      "summary": "« Gestion RH », une application web pour une agence de sécurité, en Java, Spring Boot, JSF et MySQL.",
+      "roles": [
+        "frontend",
+        "backend"
+      ],
+      "highlights": [
+        {
+          "text": "A rédigé les documents d'analyse et de conception et mené les analyses techniques.",
+          "roles": [
+            "frontend",
+            "backend"
+          ]
+        },
+        {
+          "text": "A créé et configuré les webservices REST.",
+          "roles": [
+            "backend"
+          ]
+        }
+      ],
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "JSF",
+        "MySQL"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "value": "5",
+      "label": "ans d'expérience, **du premier stage à l'IoT industriel**"
+    },
+    {
+      "value": "5/5",
+      "label": "postes avec du back-end Java : **le fil rouge du parcours**"
+    },
+    {
+      "value": "5",
+      "label": "applications métier : **IoT, POS et paiement, santé, RH, gestion de CV**"
+    },
+    {
+      "value": "3",
+      "label": "types d'outils IA créés : **skills, serveurs MCP, outils maison**"
+    }
+  ],
+  "skills": {
+    "technical": [
+      {
+        "name": "Java",
+        "group": "Langages"
+      },
+      {
+        "name": "Kotlin",
+        "group": "Langages"
+      },
+      {
+        "name": "JavaScript",
+        "group": "Langages"
+      },
+      {
+        "name": "TypeScript",
+        "group": "Langages"
+      },
+      {
+        "name": "SQL",
+        "group": "Langages"
+      },
+      {
+        "name": "HTML/CSS",
+        "group": "Langages"
+      },
+      {
+        "name": "Spring Boot",
+        "group": "Frameworks"
+      },
+      {
+        "name": "Angular",
+        "group": "Frameworks"
+      },
+      {
+        "name": "React.js",
+        "group": "Frameworks"
+      },
+      {
+        "name": "Hibernate",
+        "group": "Frameworks"
+      },
+      {
+        "name": "Maven",
+        "group": "Frameworks"
+      },
+      {
+        "name": "JUnit",
+        "group": "Frameworks"
+      },
+      {
+        "name": "Mockito",
+        "group": "Frameworks"
+      },
+      {
+        "name": "Docker",
+        "group": "Frameworks"
+      },
+      {
+        "name": "Jenkins",
+        "group": "Frameworks"
+      },
+      {
+        "name": "Claude Code",
+        "group": "IA et outillage"
+      },
+      {
+        "name": "Skills",
+        "group": "IA et outillage"
+      },
+      {
+        "name": "Serveurs MCP",
+        "group": "IA et outillage"
+      },
+      {
+        "name": "Outils de développement maison",
+        "group": "IA et outillage"
+      },
+      {
+        "name": "Agile (Scrum, Kanban)",
+        "group": "Méthodologies"
+      },
+      {
+        "name": "DevOps",
+        "group": "Méthodologies"
+      },
+      {
+        "name": "AOO",
+        "group": "Méthodologies"
+      },
+      {
+        "name": "REST API",
+        "group": "Méthodologies"
+      },
+      {
+        "name": "PostgreSQL",
+        "group": "Bases de données"
+      },
+      {
+        "name": "MySQL",
+        "group": "Bases de données"
+      },
+      {
+        "name": "Oracle",
+        "group": "Bases de données"
+      },
+      {
+        "name": "IntelliJ IDEA",
+        "group": "Outils"
+      },
+      {
+        "name": "Eclipse",
+        "group": "Outils"
+      },
+      {
+        "name": "Git",
+        "group": "Outils"
+      },
+      {
+        "name": "Jira",
+        "group": "Outils"
+      },
+      {
+        "name": "Confluence",
+        "group": "Outils"
+      },
+      {
+        "name": "Postman",
+        "group": "Outils"
+      },
+      {
+        "name": "SonarQube",
+        "group": "Outils"
+      },
+      {
+        "name": "Nexus",
+        "group": "Outils"
+      },
+      {
+        "name": "Kafka",
+        "group": "Outils"
+      },
+      {
+        "name": "RabbitMQ",
+        "group": "Outils"
+      }
+    ],
+    "languages": [
+      {
+        "name": "Arabe",
+        "level": "Natif",
+        "score": 100
+      },
+      {
+        "name": "Français",
+        "level": "Courant",
+        "score": 80
+      },
+      {
+        "name": "Anglais",
+        "level": "Intermédiaire",
+        "score": 60
+      }
+    ]
+  },
+  "education": [
+    {
+      "degree": "Diplôme National d'Ingénieur en Informatique",
+      "school": "Esprit, Tunis",
+      "start": "2019",
+      "end": "2022"
+    },
+    {
+      "degree": "Diplôme Licence en Informatique Industriel",
+      "school": "ISI, Tunis",
+      "start": "2016",
+      "end": "2019"
+    }
+  ],
+  "theme": {
+    "mode": "mixed",
+    "density": "comfortable",
+    "motion": 0.8,
+    "pdf": {
+      "ground": "ink",
+      "photo": "photo"
+    }
+  }
+}
